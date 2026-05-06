@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NourishAI - Smart Nutrition Tracker</title>
+    <meta name="description" content="A smart, context-aware nutrition tracker and habit builder.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar / Navigation -->
+        <nav class="sidebar">
+            <div class="logo">
+                <i data-lucide="leaf"></i>
+                <span>NourishAI</span>
+            </div>
+            <ul class="nav-links">
+                <li class="active" data-tab="dashboard">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Dashboard</span>
+                </li>
+                <li data-tab="logger">
+                    <i data-lucide="camera"></i>
+                    <span>Log Meal</span>
+                </li>
+                <li data-tab="insights">
+                    <i data-lucide="brain-circuit"></i>
+                    <span>Smart Insights</span>
+                </li>
+            </ul>
+            <div class="user-profile">
+                <img src="https://i.pravatar.cc/150?img=68" alt="User Profile" class="avatar">
+                <div class="user-info">
+                    <span class="user-name">Alex M.</span>
+                    <span class="user-streak"><i data-lucide="flame"></i> 14 Day Streak</span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="top-header">
+                <div>
+                    <h1>Good Afternoon, Alex</h1>
+                    <p class="subtitle">Here is your daily health overview.</p>
+                </div>
+                <div class="actions">
+                    <button class="btn btn-primary" id="quick-log-btn">
+                        <i data-lucide="plus"></i> Quick Log
+                    </button>
+                    <button class="btn btn-icon">
+                        <i data-lucide="bell"></i>
+                        <span class="badge">2</span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Dynamic Views Container -->
+            <div id="view-container">
+                <!-- Dashboard View (Injected via JS) -->
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
